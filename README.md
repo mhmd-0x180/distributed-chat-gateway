@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Distributed Real-Time Chat System
 
 ASP.NET Core + SignalR (WebSockets + MessagePack) + Redis + PostgreSQL distributed chat backend built for load testing and measurement: 30,000 concurrent WebSocket connections across 3 gateway nodes (~10K each), cross-node 1:1 DMs, a 30K-listener broadcast channel, and zero message loss across a node crash verified by sequence continuity.
@@ -162,3 +163,6 @@ Single region, single AZ, single public subnet, private IPs between nodes, **no 
 * 1x `c6i.xlarge` infra node running Redis + PostgreSQL in Docker (`deploy/aws/run-infra.sh`)
 * 3x `c6i.large`/`c6i.xlarge` load generator nodes (`deploy/aws/run-loadgen.sh`)
 * Follow **`deploy/aws/teardown-checklist.md`** immediately after capturing `results/` so no billable resources remain.
+=======
+# distributed-chat-gateway
+>>>>>>> c9119932f7194e391bfb8ecb70609a317b8a8bbb
