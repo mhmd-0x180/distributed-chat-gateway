@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Chat.Core/1.0.0": {
+        "dependencies": {
+          "Chat.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "Chat.Core.dll": {}
+        }
+      },
+      "MessagePack.Annotations/3.1.12": {
+        "runtime": {
+          "lib/netstandard2.0/MessagePack.Annotations.dll": {
+            "assemblyVersion": "3.1.12.0",
+            "fileVersion": "3.1.12.0"
+          }
+        }
+      },
+      "Chat.Contracts/1.0.0": {
+        "dependencies": {
+          "MessagePack.Annotations": "3.1.12"
+        },
+        "runtime": {
+          "Chat.Contracts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Chat.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MessagePack.Annotations/3.1.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LdI67sY7F3KK+JsrG02+DP1XFkowaZSoyfL2M88hjm1MOOsjf8amBLAJolV+zxoPUZf3uGbKzq1cMQD8PlpSpA==",
+      "path": "messagepack.annotations/3.1.12",
+      "hashPath": "messagepack.annotations.3.1.12.nupkg.sha512"
+    },
+    "Chat.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

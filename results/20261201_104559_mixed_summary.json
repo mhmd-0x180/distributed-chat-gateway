@@ -1,0 +1,34 @@
+{
+  "utcCompletedAt": "2026-12-01T10:46:46.45075Z",
+  "scenario": "mixed",
+  "targets": [
+    "http://localhost:5001",
+    "http://localhost:5002",
+    "http://localhost:5003"
+  ],
+  "users": 200,
+  "dmPairs": 100,
+  "targetDmRatePerSec": 400,
+  "msgSizeBytes": 64,
+  "sameProcessClock": true,
+  "durationSeconds": 30.56,
+  "messagesSent": 1931,
+  "acksReceived": 1250,
+  "sendErrors": 681,
+  "deliveriesReceived": 30757,
+  "avgDeliveriesPerSec": 1006.49,
+  "duplicatesReceived": 770,
+  "gapsDetected": 2474,
+  "gapsRecovered": 429,
+  "disconnects": 25,
+  "reconnects": 0,
+  "avgReconnectMs": 0,
+  "latencySamples": 30757,
+  "latencyMs": {
+    "p50": 346.879,
+    "p95": 6803.455,
+    "p99": 13762.559,
+    "max": 15925.247
+  },
+  "csvFile": "results\\20261201_104559_mixed.csv"
+}

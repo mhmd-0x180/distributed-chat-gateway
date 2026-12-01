@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "Yl0JlFMInwE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\laptop\\Desktop\\portfolio shit\\3kProject\\chat-system\\src\\Chat.Infrastructure\\Chat.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepack\\3.1.12\\messagepack.3.1.12.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepack.annotations\\3.1.12\\messagepack.annotations.3.1.12.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepackanalyzer\\3.1.12\\messagepackanalyzer.3.1.12.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.11\\microsoft.entityframeworkcore.8.0.11.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\8.0.11\\microsoft.entityframeworkcore.abstractions.8.0.11.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\8.0.11\\microsoft.entityframeworkcore.analyzers.8.0.11.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\8.0.11\\microsoft.entityframeworkcore.relational.8.0.11.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\11.0.0\\microsoft.extensions.caching.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.caching.memory\\11.0.0\\microsoft.extensions.caching.memory.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\8.0.0\\microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.1\\microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.logging\\8.0.1\\microsoft.extensions.logging.8.0.1.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.options\\11.0.0\\microsoft.extensions.options.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0\\microsoft.extensions.primitives.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.net.stringtools\\17.11.4\\microsoft.net.stringtools.17.11.4.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\npgsql\\8.0.6\\npgsql.8.0.6.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\npgsql.entityframeworkcore.postgresql\\8.0.11\\npgsql.entityframeworkcore.postgresql.8.0.11.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\respite\\3.4.35\\respite.3.4.35.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\stackexchange.redis\\3.4.35\\stackexchange.redis.3.4.35.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\system.io.hashing\\10.0.13\\system.io.hashing.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

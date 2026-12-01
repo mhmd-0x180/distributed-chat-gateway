@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Gateway — Phase 2 JWT DM Test</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; }
+    .row { display: flex; gap: 8px; margin-bottom: 10px; align-items: center; }
+    input, select, button { padding: 6px 10px; font-size: 14px; }
+    input[type="text"] { flex: 1; }
+    #log { border: 1px solid #ccc; height: 320px; overflow-y: auto; padding: 10px; font-family: monospace; font-size: 13px; background: #fafafa; }
+    .sys { color: #666; }
+    .in { color: #0a58ca; }
+    .out { color: #146c43; }
+    .ack { color: #6f42c1; }
+  </style>
+</head>
+<body>
+  <h2>Phase 2 DM Test Page (JWT Auth)</h2>
+  <p>Open this page in two tabs: connect as <strong>Alice</strong> in one tab and <strong>Bob</strong> in the other. Connects using a JWT issued by <code>POST /dev/token</code>.</p>
+
+  <div class="row">
+    <label for="userSelect">User:</label>
+    <select id="userSelect">
+      <option value="11111111-1111-1111-1111-111111111111" data-name="Alice">Alice (1111...)</option>
+      <option value="22222222-2222-2222-2222-222222222222" data-name="Bob">Bob (2222...)</option>
+    </select>
+    <button id="connectBtn">Connect</button>
+    <button id="disconnectBtn" disabled>Disconnect</button>
+    <span id="status">Disconnected</span>
+  </div>
+
+  <div class="row">
+    <label for="convId">Conversation:</label>
+    <input id="convId" type="text" value="aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" />
+    <button id="resyncBtn" disabled>Resync</button>
+  </div>
+
+  <div class="row">
+    <input id="msgInput" type="text" placeholder="Type a DM..." disabled />
+    <button id="sendBtn" disabled>Send</button>
+  </div>
+
+  <div id="log"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.7/signalr.min.js"></script>
+  <script>
+    let connection = null;
+    let lastSeq = 0;
+
+    const userSelect = document.getElementById("userSelect");
+    const convIdInput = document.getElementById("convId");
+    const msgInput = document.getElementById("msgInput");
+    const connectBtn = document.getElementById("connectBtn");
+    const disconnectBtn = document.getElementById("disconnectBtn");
+    const resyncBtn = document.getElementById("resyncBtn");
+    const sendBtn = document.getElementById("sendBtn");
+    const statusEl = document.getElementById("status");
+    const logEl = document.getElementById("log");
+
+    function appendLog(text, cls = "sys") {
+      const div = document.createElement("div");
+      div.className = cls;
+      div.textContent = `[${new Date().toISOString().slice(11, 23)}] ${text}`;
+      logEl.appendChild(div);
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    function setConnectedUi(connected) {
+      connectBtn.disabled = connected;
+      userSelect.disabled = connected;
+      disconnectBtn.disabled = !connected;
+      resyncBtn.disabled = !connected;
+      msgInput.disabled = !connected;
+      sendBtn.disabled = !connected;
+      statusEl.textContent = connected ? "Connected (WebSocket + JWT)" : "Disconnected";
+    }
+
+    connectBtn.addEventListener("click", async () => {
+      const selected = userSelect.options[userSelect.selectedIndex];
+      const userId = selected.value;
+      const name = selected.dataset.name;
+
+      let token;
+      try {
+        const res = await fetch("/dev/token", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ userId, name })
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        token = data.accessToken;
+        appendLog(`Issued dev JWT for ${data.name}`, "sys");
+      } catch (err) {
+        appendLog(`Token request failed: ${err}`, "sys");
+        return;
+      }
+
+      // SignalR appends ?access_token=<jwt> automatically on WebSocket connections.
+      connection = new signalR.HubConnectionBuilder()
+        .withUrl("/hubs/chat", {
+          skipNegotiation: true,
+          transport: signalR.HttpTransportType.WebSockets,
+          accessTokenFactory: () => token
+        })
+        .withAutomaticReconnect()
+        .build();
+
+      connection.on("message", async (msg) => {
+        if (msg.seq > lastSeq) lastSeq = msg.seq;
+        appendLog(`RECV seq=${msg.seq} from=${msg.senderId.slice(0, 8)}: ${msg.body}`, "in");
+        try {
+          await connection.invoke("DeliveryAck", msg.conversationId, msg.seq);
+        } catch (err) {
+          appendLog(`DeliveryAck failed: ${err}`, "sys");
+        }
+      });
+
+      connection.on("delivered", (receipt) => {
+        appendLog(`DELIVERED conv=${receipt.conversationId.slice(0, 8)} seq=${receipt.seq}`, "ack");
+      });
+
+      connection.onclose((err) => {
+        setConnectedUi(false);
+        appendLog(`Closed${err ? ": " + err : ""}`, "sys");
+      });
+
+      try {
+        await connection.start();
+        setConnectedUi(true);
+        appendLog(`Connected as ${name}`, "sys");
+      } catch (err) {
+        appendLog(`Connect error: ${err}`, "sys");
+      }
+    });
+
+    disconnectBtn.addEventListener("click", async () => {
+      if (connection) {
+        await connection.stop();
+        connection = null;
+      }
+    });
+
+    async function sendMessage() {
+      const body = msgInput.value.trim();
+      if (!body || !connection) return;
+
+      const convId = convIdInput.value.trim();
+      const clientMsgId = crypto.randomUUID();
+
+      try {
+        const ack = await connection.invoke("SendDirect", convId, clientMsgId, body);
+        if (ack.seq > lastSeq) lastSeq = ack.seq;
+        appendLog(`SENT seq=${ack.seq}: ${body}`, "out");
+        msgInput.value = "";
+      } catch (err) {
+        appendLog(`Send error: ${err}`, "sys");
+      }
+    }
+
+    sendBtn.addEventListener("click", sendMessage);
+    msgInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") sendMessage();
+    });
+
+    resyncBtn.addEventListener("click", async () => {
+      if (!connection) return;
+      const convId = convIdInput.value.trim();
+      try {
+        const missed = await connection.invoke("Resync", convId, lastSeq);
+        appendLog(`RESYNC afterSeq=${lastSeq} returned ${missed.length} message(s)`, "sys");
+        for (const msg of missed) {
+          if (msg.seq > lastSeq) lastSeq = msg.seq;
+          appendLog(`REPLAY seq=${msg.seq} from=${msg.senderId.slice(0, 8)}: ${msg.body}`, "in");
+        }
+      } catch (err) {
+        appendLog(`Resync error: ${err}`, "sys");
+      }
+    });
+  </script>
+</body>
+</html>

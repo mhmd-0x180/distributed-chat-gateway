@@ -1,0 +1,34 @@
+{
+  "utcCompletedAt": "2026-12-01T10:56:04.706433Z",
+  "scenario": "chaos",
+  "targets": [
+    "http://localhost:5001",
+    "http://localhost:5002",
+    "http://localhost:5003"
+  ],
+  "users": 100,
+  "dmPairs": 40,
+  "targetDmRatePerSec": 160,
+  "msgSizeBytes": 64,
+  "sameProcessClock": true,
+  "durationSeconds": 31.55,
+  "messagesSent": 4622,
+  "acksReceived": 2953,
+  "sendErrors": 1669,
+  "deliveriesReceived": 33894,
+  "avgDeliveriesPerSec": 1074.38,
+  "duplicatesReceived": 533,
+  "gapsDetected": 4788,
+  "gapsRecovered": 1793,
+  "disconnects": 0,
+  "reconnects": 0,
+  "avgReconnectMs": 0,
+  "latencySamples": 33894,
+  "latencyMs": {
+    "p50": 87.103,
+    "p95": 944.639,
+    "p99": 1412.095,
+    "max": 2059.263
+  },
+  "csvFile": "results\\20261201_105411_chaos.csv"
+}

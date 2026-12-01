@@ -1,0 +1,34 @@
+{
+  "utcCompletedAt": "2026-12-01T11:23:44.8664824Z",
+  "scenario": "dm-only",
+  "targets": [
+    "http://localhost:5001",
+    "http://localhost:5002",
+    "http://localhost:5003"
+  ],
+  "users": 200,
+  "dmPairs": 100,
+  "targetDmRatePerSec": 800,
+  "msgSizeBytes": 64,
+  "sameProcessClock": true,
+  "durationSeconds": 30.55,
+  "messagesSent": 22831,
+  "acksReceived": 22800,
+  "sendErrors": 31,
+  "deliveriesReceived": 22807,
+  "avgDeliveriesPerSec": 746.43,
+  "duplicatesReceived": 0,
+  "gapsDetected": 0,
+  "gapsRecovered": 0,
+  "disconnects": 0,
+  "reconnects": 0,
+  "avgReconnectMs": 0,
+  "latencySamples": 22807,
+  "latencyMs": {
+    "p50": 12.991,
+    "p95": 65.983,
+    "p99": 177.279,
+    "max": 1489.919
+  },
+  "csvFile": "results\\20261201_112310_dm-only.csv"
+}

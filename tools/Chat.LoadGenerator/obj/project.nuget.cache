@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "92DFmCqv644=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\laptop\\Desktop\\portfolio shit\\3kProject\\chat-system\\tools\\Chat.LoadGenerator\\Chat.LoadGenerator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\laptop\\.nuget\\packages\\hdrhistogram\\2.5.0\\hdrhistogram.2.5.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepack\\2.5.303\\messagepack.2.5.303.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepack.annotations\\3.1.12\\messagepack.annotations.3.1.12.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\10.0.15\\microsoft.aspnetcore.connections.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.http.connections.client\\10.0.15\\microsoft.aspnetcore.http.connections.client.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.http.connections.common\\10.0.15\\microsoft.aspnetcore.http.connections.common.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.signalr.client\\10.0.15\\microsoft.aspnetcore.signalr.client.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.signalr.client.core\\10.0.15\\microsoft.aspnetcore.signalr.client.core.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\10.0.15\\microsoft.aspnetcore.signalr.common.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.json\\10.0.15\\microsoft.aspnetcore.signalr.protocols.json.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.messagepack\\10.0.15\\microsoft.aspnetcore.signalr.protocols.messagepack.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.15\\microsoft.extensions.dependencyinjection.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.features\\10.0.15\\microsoft.extensions.features.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.logging\\10.0.15\\microsoft.extensions.logging.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.options\\10.0.15\\microsoft.extensions.options.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.15\\microsoft.extensions.primitives.10.0.15.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.net.stringtools\\17.6.3\\microsoft.net.stringtools.17.6.3.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\laptop\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}

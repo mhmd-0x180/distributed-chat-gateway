@@ -1,0 +1,15 @@
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\bin\Debug\net8.0\Chat.Core.deps.json
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\bin\Debug\net8.0\Chat.Core.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\bin\Debug\net8.0\Chat.Core.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\bin\Debug\net8.0\Chat.Contracts.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\bin\Debug\net8.0\Chat.Contracts.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.csproj.AssemblyReference.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.AssemblyInfoInputs.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.AssemblyInfo.cs
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.csproj.CoreCompileInputs.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.csproj.Up2Date
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\refint\Chat.Core.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\Chat.Core.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Core\obj\Debug\net8.0\ref\Chat.Core.dll

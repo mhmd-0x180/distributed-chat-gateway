@@ -1,0 +1,17 @@
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Infrastructure.deps.json
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Infrastructure.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Infrastructure.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Contracts.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Core.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Core.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\bin\Debug\net10.0\Chat.Contracts.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.AssemblyInfo.cs
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Inf.DC83C4E5.Up2Date
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\refint\Chat.Infrastructure.dll
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\Chat.Infrastructure.pdb
+C:\Users\laptop\Desktop\portfolio shit\3kProject\chat-system\src\Chat.Infrastructure\obj\Debug\net10.0\ref\Chat.Infrastructure.dll

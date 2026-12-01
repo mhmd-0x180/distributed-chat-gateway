@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3j26yJXz8rM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\laptop\\Desktop\\portfolio shit\\3kProject\\chat-system\\src\\Chat.Contracts\\Chat.Contracts.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\laptop\\.nuget\\packages\\messagepack.annotations\\3.1.12\\messagepack.annotations.3.1.12.nupkg.sha512"
+  ],
+  "logs": []
+}

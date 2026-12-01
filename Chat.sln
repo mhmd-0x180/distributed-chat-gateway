@@ -1,0 +1,57 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Contracts", "src\Chat.Contracts\Chat.Contracts.csproj", "{1A0B0001-0001-4000-8000-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Core", "src\Chat.Core\Chat.Core.csproj", "{1A0B0002-0002-4000-8000-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Infrastructure", "src\Chat.Infrastructure\Chat.Infrastructure.csproj", "{1A0B0003-0003-4000-8000-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Api", "src\Chat.Api\Chat.Api.csproj", "{1A0B0004-0004-4000-8000-000000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.LoadGenerator", "tools\Chat.LoadGenerator\Chat.LoadGenerator.csproj", "{1A0B0005-0005-4000-8000-000000000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Core.Tests", "tests\Chat.Core.Tests\Chat.Core.Tests.csproj", "{1A0B0006-0006-4000-8000-000000000006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Chat.Integration.Tests", "tests\Chat.Integration.Tests\Chat.Integration.Tests.csproj", "{1A0B0007-0007-4000-8000-000000000007}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {1A0B0001-0001-4000-8000-000000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0001-0001-4000-8000-000000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0001-0001-4000-8000-000000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0001-0001-4000-8000-000000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0002-0002-4000-8000-000000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0002-0002-4000-8000-000000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0002-0002-4000-8000-000000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0002-0002-4000-8000-000000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0003-0003-4000-8000-000000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0003-0003-4000-8000-000000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0003-0003-4000-8000-000000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0003-0003-4000-8000-000000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0004-0004-4000-8000-000000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0004-0004-4000-8000-000000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0004-0004-4000-8000-000000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0004-0004-4000-8000-000000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0005-0005-4000-8000-000000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0005-0005-4000-8000-000000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0005-0005-4000-8000-000000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0005-0005-4000-8000-000000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0006-0006-4000-8000-000000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0006-0006-4000-8000-000000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0006-0006-4000-8000-000000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0006-0006-4000-8000-000000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+        {1A0B0007-0007-4000-8000-000000000007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {1A0B0007-0007-4000-8000-000000000007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {1A0B0007-0007-4000-8000-000000000007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {1A0B0007-0007-4000-8000-000000000007}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(SolutionProperties) = preSolution
+        HideSolutionNode = FALSE
+    EndGlobalSection
+EndGlobal

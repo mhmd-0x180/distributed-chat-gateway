@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Annotations-only package keeps Chat.Contracts lightweight for both server and load generator -->
+    <PackageReference Include="MessagePack.Annotations" Version="3.1.12" />
+  </ItemGroup>
+
+</Project>

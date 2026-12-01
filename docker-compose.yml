@@ -1,0 +1,89 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    command: ["postgres", "-c", "max_connections=300"]
+    environment:
+      - POSTGRES_DB=chat
+      - POSTGRES_USER=chat
+      - POSTGRES_PASSWORD=chat_dev_pass
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chat -d chat"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports:
+      - "16379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  node1:
+    build:
+      context: .
+      dockerfile: src/Chat.Api/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - NODE_ID=node-1
+      - ROUTING_MODE=${ROUTING_MODE:-Custom}
+      - OTEL_CONSOLE_EXPORTER=${OTEL_CONSOLE_EXPORTER:-false}
+      - REDIS_CONNECTION=redis:6379,abortConnect=false
+      - POSTGRES_CONNECTION=Host=postgres;Port=5432;Database=chat;Username=chat;Password=chat_dev_pass
+      - JWT_SIGNING_KEY=dev-only-super-secret-signing-key-at-least-32-bytes-long
+    ports:
+      - "5001:8080"
+
+  node2:
+    build:
+      context: .
+      dockerfile: src/Chat.Api/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - NODE_ID=node-2
+      - ROUTING_MODE=${ROUTING_MODE:-Custom}
+      - OTEL_CONSOLE_EXPORTER=${OTEL_CONSOLE_EXPORTER:-false}
+      - REDIS_CONNECTION=redis:6379,abortConnect=false
+      - POSTGRES_CONNECTION=Host=postgres;Port=5432;Database=chat;Username=chat;Password=chat_dev_pass
+      - JWT_SIGNING_KEY=dev-only-super-secret-signing-key-at-least-32-bytes-long
+    ports:
+      - "5002:8080"
+
+  node3:
+    build:
+      context: .
+      dockerfile: src/Chat.Api/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - NODE_ID=node-3
+      - ROUTING_MODE=${ROUTING_MODE:-Custom}
+      - OTEL_CONSOLE_EXPORTER=${OTEL_CONSOLE_EXPORTER:-false}
+      - REDIS_CONNECTION=redis:6379,abortConnect=false
+      - POSTGRES_CONNECTION=Host=postgres;Port=5432;Database=chat;Username=chat;Password=chat_dev_pass
+      - JWT_SIGNING_KEY=dev-only-super-secret-signing-key-at-least-32-bytes-long
+    ports:
+      - "5003:8080"
